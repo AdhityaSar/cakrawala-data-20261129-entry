@@ -11,8 +11,8 @@ modules, hand-drawn SVG charts, no frameworks, no network requests, no build ste
 node serve.ts               # serves app/ on http://localhost:8080
 ```
 
-Then open <http://localhost:8080>. `--port <n>` moves it. The page also works when
-`app/index.html` is opened straight from disk.
+Then open <http://localhost:8080>. `--port <n>` moves it. A server is needed because the
+page loads ES modules, which a `file://` origin blocks.
 
 ## What is inside
 
